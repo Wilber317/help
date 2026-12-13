@@ -3,10 +3,24 @@
     "configurations": [
         {
             "type": "java",
+            "name": "HelpGUI",
+            "request": "launch",
+            "mainClass": "HelpGUI",
+            "projectName": "help_7501d6c4"
+        },
+        {
+            "type": "java",
+            "name": "help",
+            "request": "launch",
+            "mainClass": "help",
+            "projectName": "help_7501d6c4"
+        },
+        {
+            "type": "java",
             "name": "main",
             "request": "launch",
             "mainClass": "help",
             "projectName": "HelpProject"
-     }
+        }
     ]
 }
